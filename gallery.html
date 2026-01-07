@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galerie– Futbolia</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">Futbolia</div>
+  <nav class="nav-links">
+    <a href="index.html">Startseite</a>
+    <a href="angebote.html">Angebote</a>
+    <a href="ueber-uns.html">Über uns</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="gallery.html">Galerie</a>
+  </nav>
+</header>
+
+
+<!-- Hero -->
+<section class="hero" style="
+    background-image: url('bilder/training.jpg');
+    background-size: 120% auto;
+    background-position: center;
+    min-height: 70vh;
+    position: relative !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+">
+  <div class="hero-overlay" style="
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.4);
+  "></div>
+  
+  <div class="hero-text" style="
+      /* NUKLEAR - ALLES zurücksetzen */
+      all: unset !important;
+      
+      /* Dann neue Werte setzen */
+      display: block !important;
+      position: relative !important;
+      background: rgba(0,0,0,0.85) !important;
+      padding: 40px !important;
+      border-radius: 15px !important;
+      text-align: center !important;
+      max-width: 700px !important;
+      width: 90% !important;
+      color: white !important;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
+      z-index: 10 !important;
+      margin: 0 auto !important; /* Zentriert im Flex-Container */
+      
+
+  ">
+    <h1 style="color: white !important;">Galerie</h1>
+    <p style="color: #a3d5ff !important;">Einblicke in unsere Camps</p>
+  </div>
+</section>
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unsere Galerie</title>
+    <!-- Verlinke deine vorhandene CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Optionale zusätzliche Styles nur für Galerie -->
+    <style>
+        .galerie-header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .galerie-header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        
+        .galerie-header p {
+            margin: 10px 0 0 0;
+            opacity: 0.9;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  .footer {
+    background: #f8f9fa;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 50px;
+    border-top: 1px solid #eaeaea;
+  }
+  
+  .footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+  }
+  
+  .footer-icon {
+    color: #555;
+    font-size: 22px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  
+  .footer-icon:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  }
+  
+  .footer-icon.instagram:hover { color: #E1306C; background: #fce8f1; }
+  .footer-icon.facebook:hover { color: #1877F2; background: #e8f0fe; }
+  .footer-icon.email:hover { color: #EA4335; background: #fce8e6; }
+  .footer-icon.phone:hover { color: #34A853; background: #e8f6eb; }
+  .footer-icon.youtube:hover { color: #FF0000; background: #ffe6e6; }
+  
+  .footer p {
+    color: #666;
+    font-size: 15px;
+    margin: 0;
+  }
+</style>
+</head>
+<body>
+    <!-- Header Bereich -->
+    <header class="galerie-header">
+        <h1>Unsere Galerie</h1>
+        <p>Klicken Sie auf ein Bild für eine größere Ansicht</p>
+    </header>
+    
+    <!-- Hauptinhalt -->
+    <main>
+        <!-- Hier kommt die Galerie rein -->
+        <div id="galerie-container" class="galerie-container">
+            <!-- JavaScript füllt dies automatisch -->
+        </div>
+    </main>
+    
+    <!-- Lightbox (versteckt) -->
+    <div id="lightbox" class="lightbox">
+    <button id="lightbox-close" class="lightbox-close">×</button>
+    
+    <!-- Navigation Buttons -->
+    <button id="lightbox-prev" class="lightbox-nav lightbox-prev">‹</button>
+    <button id="lightbox-next" class="lightbox-nav lightbox-next">›</button>
+    
+    <!-- Counter -->
+    <div class="lightbox-counter">
+        <span id="lightbox-counter">1/20</span>
+    </div>
+    
+    <div class="lightbox-content">
+        <img id="lightbox-img" src="" alt="">
+        <div class="lightbox-info">
+            <h2 id="lightbox-title"></h2>
+            <p id="lightbox-desc"></p>
+        </div>
+    </div>
+</div>
+    
+    <!-- WICHTIG: JavaScript Datei verlinken -->
+    <script src="script.js"></script>
+</body>
+</html>
+<footer class="footer">
+  <!-- Social Media Icons -->
+  <div style="display: flex; justify-content: center; gap: 20px; margin-bottom: 20px;">
+    <a href="https://www.instagram.com/myfutbolia" target="_blank" style="color: #333; font-size: 20px;">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://www.facebook.com/myfutbolia" target="_blank" style="color: #333; font-size: 20px;">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="mailto:info@futbolia.de" style="color: #333; font-size: 20px;">
+      <i class="fas fa-envelope"></i>
+    </a>
+    <a href="tel:+491567640940" style="color: #333; font-size: 20px;">
+      <i class="fas fa-phone"></i>
+    </a>
+    <a href="https://www.youtube.com/@myfutbolia" target="_blank" style="color: #333; font-size: 20px;">
+      <i class="fab fa-youtube"></i>
+    </a>
+  </div>
+
+  <!-- Rechtliche Links -->
+  <div style="text-align: center; margin: 25px 0;">
+    <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 15px 25px; margin-bottom: 15px;">
+      <a href="agb.html" style="color: #555; text-decoration: none; font-size: 14px;">
+        AGB
+      </a>
+      <a href="FAQ.html" style="color: #555; text-decoration: none; font-size: 14px;">
+        FAQ
+      </a>
+      <a href="datenschutz.html" style="color: #555; text-decoration: none; font-size: 14px;">
+        Datenschutz
+      </a>
+      <a href="kinderschutz.html" style="color: #555; text-decoration: none; font-size: 14px;">
+        Kinderschutzkonzept
+      </a>
+      <a href="impressum.html" style="color: #555; text-decoration: none; font-size: 14px;">
+        Impressum
+      </a>
+    </div>
+  </div>
+
+  <!-- Bankverbindung -->
+  <p style="color: #666; font-size: 14px; line-height: 1.6; margin: 20px 0; text-align: center;">
+    <i>
+      Bankverbindung<br>
+      Kontoinhaber: Futbolia gUG<br>
+      IBAN: DE66 3705 0198 1958 2496 80<br>
+      BIC: COLSDE33XXX<br>
+      Sparkasse KölnBonn
+    </i>
+  </p>
+
+  <!-- Sponsoren -->
+  <p style="color: #666; text-align: center; margin: 20px 0;">
+    <i>Unsere Sponsoren</i>
+  </p>
+  
+  <div class="sponsors-section">
+    <div class="sponsors-logos">
+      <!-- Sponsor 1 -->
+      <div class="sponsor-logo">
+        <a href="https://www.van-de-sandt.de" target="_blank">
+          <img src="bilder/sponsor4.jpg" alt="Van de Sandt">
+        </a>
+      </div>
+      <!-- Sponsor 2 -->
+      <div class="sponsor-logo">
+        <a href="https://www.argus-pc.de" target="_blank">
+          <img src="bilder/sponsor1.jpg" alt="Argus PC">
+        </a>
+      </div>
+      <!-- Sponsor 3 -->
+      <div class="sponsor-logo">
+        <a href="https://www.vd-elektrotechnik.de" target="_blank">
+          <img src="bilder/sponsor2.jpg" alt="VD Elektrotechnik">
+        </a>
+      </div>
+      <!-- Sponsor 4 -->
+      <div class="sponsor-logo">
+        <a href="https://www.elektrotechnik-kaspers.de" target="_blank">
+          <img src="bilder/sponsor3.jpg" alt="Elektrotechnik Kaspers">
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="copyright" style="padding-top: 20px; margin-top: 30px; border-top: 1px solid #eaeaea;">
+    <p style="color: #777; font-size: 13px; margin: 0; text-align: center;">
+      © 2025 Futbolia Bonn · Alle Rechte vorbehalten
+    </p>
+  </div>
+</footer>
+<script>
+// Team-Mitglieder Animation beim Scrollen
+const members = document.querySelectorAll('.team-member');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+    }
+  });
+},{threshold:0.3});
+
+members.forEach(member => observer.observe(member));
+</script>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const heroText = document.querySelector(".hero-text");
+  const heroOverlay = document.querySelector(".hero-overlay");
+  
+  // 1. Check ob Elemente existieren
+  console.log("Hero Text gefunden:", heroText);
+  console.log("Hero Overlay gefunden:", heroOverlay);
+  
+  // 2. Temporär Overlay entfernen zum Testen
+  if (heroOverlay) {
+    heroOverlay.style.display = "none";
+  }
+  
+  // 3. Hero Text sichtbar machen
+  if (heroText) {
+    heroText.style.opacity = "1";
+    heroText.style.transform = "translateY(0)";
+    heroText.style.zIndex = "9999";
+    heroText.style.position = "relative";
+    
+  }
+});
+</script>
+</body>
+</html>
